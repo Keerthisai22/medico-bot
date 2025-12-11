@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MedAI — Smart Medical Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1 class="title">MedAI Health Assistant</h1>
+    <p class="subtitle">Your Personal Medical Intelligence</p>
+
+    <div class="grid">
+
+        <div class="card" onclick="openFeature('symptom')">
+            🩺 Symptom Checker
+        </div>
+
+        <div class="card" onclick="openFeature('medicine')">
+            💊 Medicine Alternatives
+        </div>
+
+        <div class="card" onclick="openFeature('emergency')">
+            🚨 Emergency Advisor
+        </div>
+
+        <div class="card" onclick="openFeature('scanner')">
+            👤 Holo Body Scanner
+        </div>
+
+        <div class="card" onclick="openFeature('mood')">
+            😊 Mood Doctor
+        </div>
+
+        <div class="card" onclick="openFeature('audio')">
+            🎙 Breath Audio Diagnosis
+        </div>
+
+        <div class="card" onclick="openFeature('radar')">
+            📡 Medicine Interaction Radar
+        </div>
+
+        <div class="card" onclick="openFeature('summary')">
+            📘 Auto Health Summary
+        </div>
+
+    </div>
+</div>
+
+<!-- Popup -->
+<div class="popup" id="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup()">✖</span>
+        <h2 id="featureTitle"></h2>
+        <textarea id="userInput" placeholder="Type your question..."></textarea>
+        <button onclick="process()">Generate</button>
+        <div id="output"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
